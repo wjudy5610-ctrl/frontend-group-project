@@ -1,0 +1,22 @@
+
+{
+    "salonName": "Glow Beauty Salon",
+    "services": [
+        {
+            "id": 1,
+            "name": "Hair Styling"
+        },
+        {
+            "id": 2,
+            "name": "Nail Care"
+        },
+        {
+            "id": 3,
+            "name": "Facial Treatment"
+        },
+        {
+            "id": 4,
+            "name": "Makeup"
+        }
+    ]
+}

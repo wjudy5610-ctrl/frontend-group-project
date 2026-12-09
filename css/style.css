@@ -1,0 +1,183 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8fa;
+    color: #333;
+}
+
+header {
+    background-color: #6d294f;
+    color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+#home {
+    background-color: #f2dce7;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+section {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+section h2 {
+    color: #6d294f;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #6d294f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 25px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #6d294f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.service-card {
+    background-color: white;
+    padding: 30px;
+    width: 230px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card h3 {
+    color: #6d294f;
+    margin-bottom: 15px;
+}
+
+/* APPOINTMENT BOOKING SECTION */
+
+.booking-section {
+    padding: 60px 20px;
+    background-color: #fff5f7;
+    text-align: center;
+}
+
+.booking-section h2 {
+    font-size: 32px;
+    color: #b34d72;
+    margin-bottom: 10px;
+}
+
+.booking-section p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+#bookingForm {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+#bookingForm label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #444;
+    font-weight: bold;
+}
+
+#bookingForm input,
+#bookingForm select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#bookingForm input:focus,
+#bookingForm select:focus {
+    outline: none;
+    border-color: #b34d72;
+}
+
+#bookingForm button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #b34d72;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#bookingForm button:hover {
+    background-color: #913956;
+}
+
+/* SAVED APPOINTMENTS SECTION */
+
+.appointments-section {
+    padding: 60px 20px;
+    background-color: #fff5f7;
+    text-align: center;
+}
+
+.appointments-section h2 {
+    font-size: 32px;
+    color: #b34d72;
+    margin-bottom: 10px;
+}
+
+.appointments-section p {
+    color: #666;
+}
+
+#appointmentsList {
+    max-width: 800px;
+    margin: 25px auto 0;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
