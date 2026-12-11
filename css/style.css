@@ -283,4 +283,83 @@ footer {
     margin-top: 12px;
 }
 
+/* ========================================
+   HAIRSTYLES CATALOGUE PAGE
+======================================== */
+
+.hairstyles-intro {
+    text-align: center;
+    padding: 55px 20px 30px;
+    background-color: #fff5f7;
+}
+
+.hairstyles-intro h2 {
+    color: #b34d72;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hairstyles-intro p {
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+#hairstyles-catalogue {
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+#hairstyles-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.hairstyle-card {
+    background-color: #fff5f7;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.hairstyle-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.hairstyle-card-content {
+    padding: 18px;
+}
+
+.hairstyle-card h3 {
+    color: #b34d72;
+    margin-bottom: 12px;
+}
+
+.hairstyle-card p {
+    color: #555;
+    margin: 8px 0;
+}
+
+.hairstyle-card button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    background-color: #b34d72;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hairstyle-card button:hover {
+    background-color: #923b5b;
+}
+
+
 

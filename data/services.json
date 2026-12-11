@@ -1,6 +1,7 @@
 
 {
     "salonName": "Glow Beauty Salon",
+
     "services": [
         {
             "id": 1,
@@ -17,6 +18,37 @@
         {
             "id": 4,
             "name": "Makeup"
+        }
+    ],
+
+    "hairstyles": [
+        {
+            "id": 1,
+            "name": "Knotless Braids",
+            "price": 3500,
+            "duration": 240,
+            "image": "images/knotless Braids.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Cornrows",
+            "price": 1800,
+            "duration": 120,
+            "image": "images/conrows.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Box Braids",
+            "price": 3000,
+            "duration": 180,
+            "image": "images/boxbraide.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Silk Press",
+            "price": 2500,
+            "duration": 120,
+            "image": "images/silk press.jpg"
         }
     ]
 }
