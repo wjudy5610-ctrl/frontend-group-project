@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Glow Beauty Salon</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Glow Beauty Salon</h1>
+        <p>Administrator Dashboard</p>
+    </header>
+
+    
+<main>
+
+    <!-- ADMIN LOGIN -->
+    <section id="admin-login">
+        <h2>Administrator Login</h2>
+        <p>Please sign in to manage salon appointments.</p>
+
+        <form id="loginForm">
+            <label for="adminUsername">Username</label>
+            <input type="text" id="adminUsername"
+                   placeholder="Enter username" required>
+
+            <label for="adminPassword">Password</label>
+            <input type="password" id="adminPassword"
+                   placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+            <p id="loginMessage"></p>
+        </form>
+    </section>
+
+    <!-- ADMIN DASHBOARD -->
+    <section id="admin-dashboard" hidden>
+        <h2>Customer Appointments</h2>
+        <p>Manage and review customer bookings.</p>
+
+        <button id="logoutButton" type="button">Logout</button>
+
+        <div id="appointmentsList">
+            <p>Loading appointments...</p>
+        </div>
+    </section>
+
+</main>
+
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
