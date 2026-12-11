@@ -361,5 +361,445 @@ footer {
     background-color: #923b5b;
 }
 
+/* ========================================
+   NAIL CARE CATALOGUE PAGE
+======================================== */
+
+.nails-intro {
+    text-align: center;
+    padding: 55px 20px 30px;
+    background-color: #fff5f7;
+}
+
+.nails-intro h2 {
+    color: #b34d72;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.nails-intro p {
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+#nails-catalogue {
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+#nails-container {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+    );
+
+    gap: 25px;
+}
+
+.nail-card {
+    background-color: #fff5f7;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s ease;
+}
+
+.nail-card:hover {
+    transform: translateY(-5px);
+}
+
+.nail-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.nail-card-content {
+    padding: 18px;
+}
+
+.nail-card h3 {
+    color: #b34d72;
+    margin-bottom: 12px;
+}
+
+.nail-card p {
+    color: #555;
+    margin: 8px 0;
+}
+
+/* CLICKABLE SERVICE CARDS */
+
+.service-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.service-card span {
+    display: inline-block;
+    margin-top: 12px;
+    color: #b34d72;
+    font-weight: bold;
+}
+
+/* NAIL CARE APPOINTMENT BUTTON */
+
+.nail-card button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    background-color: #b34d72;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.nail-card button:hover {
+    background-color: #923b5b;
+}
+
+/* ========================================
+   APPOINTMENT SUMMARY PAGE
+======================================== */
+
+.appointment-intro {
+    text-align: center;
+    padding: 55px 20px 30px;
+    background-color: #fff5f7;
+}
+
+.appointment-intro h2 {
+    color: #b34d72;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.appointment-intro p {
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.appointment-summary {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.selected-service-card {
+    background-color: #fff5f7;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.selected-service-card h3 {
+    color: #b34d72;
+    margin-bottom: 10px;
+}
+
+.selected-service-card p {
+    color: #555;
+    margin: 7px 0;
+}
+
+.selected-service-card button {
+    background-color: #b34d72;
+    color: white;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.selected-service-card button:hover {
+    background-color: #923b5b;
+}
+
+#appointmentTotals {
+    background-color: #fff5f7;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+#appointmentTotals h2 {
+    color: #b34d72;
+    margin-bottom: 18px;
+}
+
+#appointmentTotals p {
+    margin: 12px 0;
+}
+
+#clearSelection {
+    background-color: #923b5b;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.appointment-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.appointment-actions a {
+    display: inline-block;
+    padding: 12px 18px;
+    background-color: #b34d72;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.appointment-actions a:hover {
+    background-color: #923b5b;
+}
+
+/* ========================================
+   MULTIPLE SERVICE BOOKING SUMMARY
+======================================== */
+
+.booking-selection {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #fff5f7;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.booking-selection h3 {
+    color: #b34d72;
+    margin-bottom: 15px;
+}
+
+#bookingSelectedServices p {
+    margin: 8px 0;
+    color: #555;
+}
+
+#bookingTotals {
+    border-top: 1px solid #e5c5d1;
+    margin-top: 15px;
+    padding-top: 12px;
+}
+
+#bookingTotals p {
+    margin: 8px 0;
+}
+
+.booking-selection a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #b34d72;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.booking-selection a:hover {
+    text-decoration: underline;
+}
+
+#bookingMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* ========================================
+   FACIAL TREATMENTS PAGE
+======================================== */
+
+.facials-intro {
+    text-align: center;
+    padding: 55px 20px 30px;
+    background-color: #fff5f7;
+}
+
+.facials-intro h2 {
+    color: #b34d72;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.facials-intro p {
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+#facials-catalogue {
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+#facials-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.facial-card {
+    background-color: #fff5f7;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.facial-card:hover {
+    transform: translateY(-5px);
+}
+
+.facial-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.facial-card-content {
+    padding: 18px;
+}
+
+.facial-card h3 {
+    color: #b34d72;
+    margin-bottom: 12px;
+}
+
+.facial-card p {
+    color: #555;
+    margin: 8px 0;
+}
+
+.facial-card button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    background-color: #b34d72;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.facial-card button:hover {
+    background-color: #923b5b;
+}
+
+/* ========================================
+   MAKEUP SERVICES PAGE
+======================================== */
+
+.makeup-intro {
+    text-align: center;
+    padding: 55px 20px 30px;
+    background-color: #fff5f7;
+}
+
+.makeup-intro h2 {
+    color: #b34d72;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.makeup-intro p {
+    color: #666;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+#makeup-catalogue {
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+#makeup-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.makeup-card {
+    background-color: #fff5f7;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.makeup-card:hover {
+    transform: translateY(-5px);
+}
+
+.makeup-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.makeup-card-content {
+    padding: 18px;
+}
+
+.makeup-card h3 {
+    color: #b34d72;
+    margin-bottom: 12px;
+}
+
+.makeup-card p {
+    color: #555;
+    margin: 8px 0;
+}
+
+.makeup-card button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    background-color: #b34d72;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.makeup-card button:hover {
+    background-color: #923b5b;
+}
 
 

@@ -3,99 +3,210 @@
 // GLOW BEAUTY SALON - MAIN JAVASCRIPT
 // ========================================
 
-
 // 1. HERO BUTTON - SCROLL TO SERVICES
-
-const button = document.querySelector("button");
+const exploreButton = document.querySelector("#home button");
 const servicesSection = document.getElementById("services");
 
-if (button && servicesSection) {
-    button.addEventListener("click", function() {
-        servicesSection.scrollIntoView({
-            behavior: "smooth"
-        });
+if (exploreButton && servicesSection) {
+    exploreButton.addEventListener("click", function () {
+        servicesSection.scrollIntoView({ behavior: "smooth" });
     });
 }
 
+// 2. DISPLAY SELECTED TREATMENTS ON BOOKING PAGE
+const bookingSelectedServices =
+    document.getElementById("bookingSelectedServices");
 
-// 2. LOAD SALON SERVICES FROM JSON
+const bookingTotalPrice =
+    document.getElementById("bookingTotalPrice");
 
-const serviceSelect = document.getElementById("service");
-
-if (serviceSelect) {
-    fetch("data/services.json")
-        .then(response => {
-            if (!response.ok) {
-                throw new Error("Unable to load salon services.");
-            }
-
-            return response.json();
-        })
-        .then(data => {
-            data.services.forEach(service => {
-                const option = document.createElement("option");
-
-                option.value = service.name;
-                option.textContent = service.name;
-
-                serviceSelect.appendChild(option);
-            });
-        })
-        .catch(error => {
-            console.error("Services loading error:", error);
-        });
-}
-
-
-// 3. APPOINTMENT BOOKING FUNCTIONALITY
+const bookingTotalDuration =
+    document.getElementById("bookingTotalDuration");
 
 const bookingForm = document.getElementById("bookingForm");
+const bookingMessage = document.getElementById("bookingMessage");
+const dateInput = document.getElementById("date");
 
+// Convert minutes into readable hours and minutes
+function formatDuration(minutes) {
+    const hours = Math.floor(minutes / 60);
+    const remainingMinutes = minutes % 60;
+
+    if (hours === 0) {
+        return remainingMinutes + " minutes";
+    }
+
+    if (remainingMinutes === 0) {
+        return hours + (hours === 1 ? " hour" : " hours");
+    }
+
+    return hours + " hours " + remainingMinutes + " minutes";
+}
+
+// Display selected treatments and totals
+function displayBookingSelection() {
+    if (!bookingSelectedServices || !window.SalonCart) {
+        return;
+    }
+
+    const selected = SalonCart.getSelected();
+    const totals = SalonCart.getTotals();
+
+    bookingSelectedServices.innerHTML = "";
+
+    if (selected.length === 0) {
+        bookingSelectedServices.textContent =
+            "No treatments selected yet. Please explore our services.";
+
+    } else {
+        selected.forEach(service => {
+            const item = document.createElement("p");
+
+            item.textContent =
+                service.name + " — KSh " +
+                service.price.toLocaleString("en-KE") +
+                " (" + formatDuration(service.duration) + ")";
+
+            bookingSelectedServices.appendChild(item);
+        });
+    }
+
+    bookingTotalPrice.textContent =
+        "KSh " + totals.price.toLocaleString("en-KE");
+
+    bookingTotalDuration.textContent =
+        formatDuration(totals.duration);
+}
+
+// 3. PREVENT CUSTOMERS FROM SELECTING PAST DATES
+function getLocalDate() {
+    const today = new Date();
+
+    return [
+        today.getFullYear(),
+        String(today.getMonth() + 1).padStart(2, "0"),
+        String(today.getDate()).padStart(2, "0")
+    ].join("-");
+}
+
+if (dateInput) {
+    dateInput.min = getLocalDate();
+}
+
+// 4. VALIDATE AND SAVE APPOINTMENT
 if (bookingForm) {
-    bookingForm.addEventListener("submit", function(event) {
+    bookingForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        // Collect customer details
+        const selected = SalonCart.getSelected();
+        const totals = SalonCart.getTotals();
+
+        const name = document.getElementById("name").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const date = dateInput.value;
+        const time = document.getElementById("time").value;
+
+        // Ensure at least one treatment is selected
+        if (selected.length === 0) {
+            bookingMessage.textContent =
+                "Please select at least one treatment before booking.";
+            return;
+        }
+
+        // Validate customer name
+        if (name.length < 2) {
+            bookingMessage.textContent =
+                "Please enter a valid full name.";
+            return;
+        }
+
+        // Validate phone number
+        const phonePattern = /^\+?[0-9\s()-]{7,15}$/;
+
+        if (!phonePattern.test(phone)) {
+            bookingMessage.textContent =
+                "Please enter a valid phone number.";
+            return;
+        }
+
+        // Validate appointment date
+        if (!date || date < getLocalDate()) {
+            bookingMessage.textContent =
+                "Please select today or a future appointment date.";
+            return;
+        }
+
+        // Validate appointment time
+        if (!time) {
+            bookingMessage.textContent =
+                "Please select your preferred appointment time.";
+            return;
+        }
+
+        // Create appointment record
         const booking = {
             id: Date.now(),
-            name: document.getElementById("name").value.trim(),
-            phone: document.getElementById("phone").value.trim(),
-            service: document.getElementById("service").value,
-            date: document.getElementById("date").value,
-            time: document.getElementById("time").value
+            name: name,
+            phone: phone,
+            services: selected,
+            totalPrice: totals.price,
+            totalDuration: totals.duration,
+            date: date,
+            time: time,
+            status: "Pending"
         };
 
+        // Save appointment without deleting previous bookings
         try {
-            // Retrieve existing bookings
             const bookings = JSON.parse(
                 localStorage.getItem("salonBookings") || "[]"
             );
 
-            // Add new booking
             bookings.push(booking);
 
-            // Save bookings as JSON
             localStorage.setItem(
                 "salonBookings",
                 JSON.stringify(bookings)
             );
 
-            // Confirm successful booking
+            bookingMessage.textContent =
+                "Your appointment has been booked successfully!";
+
             alert(
-                "Appointment Booking Successful!\n\n" +
-                "Customer: " + booking.name + "\n" +
-                "Phone: " + booking.phone + "\n" +
-                "Service: " + booking.service + "\n" +
-                "Date: " + booking.date + "\n" +
-                "Time: " + booking.time
+                "GLOW BEAUTY SALON\n\n" +
+                "Booking Successful!\n\n" +
+                "Customer: " + name + "\n" +
+                "Phone: " + phone + "\n" +
+                "Treatments: " +
+                selected.map(service => service.name).join(", ") +
+                "\nTotal Price: KSh " +
+                totals.price.toLocaleString("en-KE") +
+                "\nEstimated Duration: " +
+                formatDuration(totals.duration) +
+                "\nDate: " + date +
+                "\nTime: " + time
             );
 
-            // Clear the form
             bookingForm.reset();
+            SalonCart.clear();
+
+            dateInput.min = getLocalDate();
+            displayBookingSelection();
 
         } catch (error) {
             console.error("Booking storage error:", error);
-            alert("Sorry, we could not save your booking. Please try again.");
+
+            bookingMessage.textContent =
+                "Sorry, we could not save your booking. Please try again.";
         }
     });
 }
+
+// 5. UPDATE SUMMARY WHEN SELECTION CHANGES
+window.addEventListener(
+    "salonCartUpdated",
+    displayBookingSelection
+);
+
+// DISPLAY SELECTED TREATMENTS WHEN PAGE LOADS
+displayBookingSelection();

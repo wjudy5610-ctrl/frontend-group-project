@@ -50,5 +50,100 @@
             "duration": 120,
             "image": "images/silk press.jpg"
         }
-    ]
+    ],
+
+    "nailCare": [
+        {
+            "id": 1,
+            "name": "Classic Manicure",
+            "price": 1500,
+            "duration": 60,
+            "image": "images/classic-manicure.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Gel Polish",
+            "price": 800,
+            "duration": 90,
+            "image": "images/gel-polish.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Acrylic Extensions",
+            "price": 2500,
+            "duration": 150,
+            "image": "images/acrylic.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Pedicure",
+            "price": 1200,
+            "duration": 60,
+            "image": "images/pedicure.jpg"
+        }
+    ],
+
+"facialTreatments": [
+    {
+        "id": 1,
+        "name": "Classic Facial",
+        "price": 1500,
+        "duration": 60,
+        "image": "images/facial.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Deep Cleansing Facial",
+        "price": 2000,
+        "duration": 75,
+        "image": "images/deepC.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Hydrating Facial",
+        "price": 2500,
+        "duration": 60,
+        "image": "images/hydrating.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Anti-Aging Facial",
+        "price": 3000,
+        "duration": 90,
+        "image": "images/anti-aging.jpg"
+    }
+],
+
+"makeup": [
+    {
+        "id": 1,
+        "name": "Natural Makeup",
+        "price": 1500,
+        "duration": 45,
+        "image": "images/natural-makeup.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Bridal Makeup",
+        "price": 5000,
+        "duration": 120,
+        "image": "images/Bridal-makeup.jpg"
+    },
+    {
+        "id": 3,
+        "name": "party Makeup",
+        "price": 3000,
+        "duration": 75,
+        "image": "images/party-makeup.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Photoshoot Makeup",
+        "price": 3500,
+        "duration": 90,
+        "image": "images/photograph-makeup.jpg"
+    }
+]
+
+
 }
