@@ -4,178 +4,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Glow Beauty Salon</title>
 
-    <!-- Connect CSS -->
+    <title>Welcome | Glow Beauty Salon</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="welcome-page">
 
-    <header>
+    <header class="welcome-header">
+
         <h1>Glow Beauty Salon</h1>
 
         <nav>
-            <a href="#home">Home</a>
+            <a href="index.html">Home</a>
             <a href="#about">About</a>
-            <a href="#services">Services</a>
+            <a href="services.html">Services</a>
             <a href="#contact">Contact</a>
+            <a href="admin.html">Admin</a>
         </nav>
+
     </header>
 
     <main>
-        <section id="home">
-            <h2>Welcome to Glow Beauty Salon</h2>
-            <p>Discover your beauty. Experience the difference.</p>
-            <button>Explore Our Services</button>
+
+        <!-- WELCOME HERO -->
+        <section class="welcome-hero" id="home">
+
+            <div class="welcome-content">
+
+                <p class="welcome-tagline">
+                    BEAUTY • ELEGANCE • CONFIDENCE
+                </p>
+
+                <h2>
+                    Beauty Begins With You.
+                </h2>
+
+                <p class="welcome-description">
+                    Welcome to Glow Beauty Salon, where beauty
+                    meets confidence. Discover professional
+                    beauty services designed to help you look
+                    and feel your very best.
+                </p>
+
+                <a href="services.html" class="explore-button">
+                    Explore Our Services
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+            <div class="welcome-image">
+                <img src="images/salon-home.jpg"
+                     alt="Beauty and elegance at Glow Beauty Salon">
+            </div>
+
         </section>
 
-        <section id="about">
-            <h2>About Us</h2>
-            <p>We offer professional beauty and salon services
-            to help you look and feel your best.</p>
-        </section>
+        <!-- ABOUT -->
+        <section class="welcome-about" id="about">
 
-        
-
-<section id="services">
-    <h2>Our Beauty Services</h2>
-    <p>Explore our range of professional services.</p>
-
-    <div class="service-container">
-
-        <!-- HAIR STYLING -->
-        <a href="hairstyles.html" class="service-card">
-            <h3>Hair Styling</h3>
-            <p>Beautiful hairstyles for every occasion.</p>
-            <span>Explore Hairstyles →</span>
-        </a>
-
-        <!-- NAIL CARE -->
-        <a href="nails.html" class="service-card">
-            <h3>Nail Care</h3>
-            <p>Professional manicures and pedicures.</p>
-            <span>Explore Nail Care →</span>
-        </a>
-
-        <!-- FACIAL TREATMENT -->
-        <a href="facials.html" class="service-card">
-            <h3>Facial Treatment</h3>
-            <p>Refresh and rejuvenate your skin.</p>
-            <span>Explore Facial Treatments →</span>
-        </a>
-
-        <!-- MAKEUP -->
-        <a href="makeup.html" class="service-card">
-            <h3>Makeup</h3>
-            <p>Professional makeup for your special moments.</p>
-            <span>Explore Makeup →</span>
-        </a>
-
-    </div>
-</section>
-
-<!-- Appointment Booking Section -->
-
-<!-- APPOINTMENT BOOKING SECTION -->
-<section id="booking" class="booking-section">
-
-    <h2>Book an Appointment</h2>
-
-    <p>Let us help you look and feel your best.</p>
-
-    <!-- CUSTOMER SELECTED TREATMENTS -->
-    <div class="booking-selection">
-
-        <h3>Your Selected Treatments</h3>
-
-        <div id="bookingSelectedServices">
-            <p>No treatments selected yet.</p>
-        </div>
-
-        <div id="bookingTotals">
+            <h2>Welcome to Glow</h2>
 
             <p>
-                Total Price:
-                <strong id="bookingTotalPrice">KSh 0</strong>
+                We offer professional beauty and salon services
+                to help you look and feel your best.
+                At Glow Beauty Salon, your beauty and confidence
+                are our priority.
             </p>
+
+            <a href="services.html" class="about-link">
+                Discover What We Offer →
+            </a>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section class="welcome-contact" id="contact">
+
+            <h2>Get in Touch</h2>
 
             <p>
-                Estimated Duration:
-                <strong id="bookingTotalDuration">0 hours</strong>
+                Ready for your beauty experience?
+                Explore our services and book your appointment.
             </p>
 
-        </div>
+            <a href="services.html" class="about-link">
+                Visit Our Services →
+            </a>
 
-        <a href="appointment.html">
-            Review Your Selections
-        </a>
-
-    </div>
-
-    <!-- CUSTOMER BOOKING FORM -->
-    <form id="bookingForm">
-
-        <label for="name">Full Name</label>
-
-        <input
-            type="text"
-            id="name"
-            placeholder="Enter your full name"
-            required
-        >
-
-        <label for="phone">Phone Number</label>
-
-        <input
-            type="tel"
-            id="phone"
-            placeholder="Enter your phone number"
-            required
-        >
-
-        <label for="date">Appointment Date</label>
-
-        <input
-            type="date"
-            id="date"
-            required
-        >
-
-        <label for="time">Preferred Time</label>
-
-        <input
-            type="time"
-            id="time"
-            required
-        >
-
-        <button type="submit">Confirm Appointment</button>
-
-    </form>
-
-    <p id="bookingMessage"></p>
-
-</section>
-
-
-
-
-
-
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>Get in touch with us for bookings and enquiries.</p>
         </section>
+
     </main>
 
     <footer>
         <p>&copy; 2026 Glow Beauty Salon. All rights reserved.</p>
     </footer>
-
-    <!-- Connect JavaScript -->
-    <script src="js/booking-cart.js"></script>
-<script src="js/script.js"></script>
 
 </body>
 </html>
