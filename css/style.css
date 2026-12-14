@@ -5,9 +5,10 @@
     box-sizing: border-box;
 }
 body {
-    
-    background-image: linear-gradient(rgba(255, 248, 250, 0.85), rgba(255, 248, 250, 0.85)), 
-                      url("../images/digital vault.png");
+    margin: 0;
+    padding: 0;
+    font-family:Arial, sans-serif;
+    background-image: url("../images/background.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -30,7 +31,7 @@ nav a {
 }
 
 #home {
-    background-color: #f2dce7;
+    background-color:rgba(242, 220, 231, 0.85);
     text-align: center;
     padding: 100px 20px;
 }
