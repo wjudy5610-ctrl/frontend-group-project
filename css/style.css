@@ -3,12 +3,14 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
 body {
-    font-family: Arial, sans-serif;
-    background-color: #fff8fa;
-    color: #333;
+    
+    background-image: linear-gradient(rgba(255, 248, 250, 0.85), rgba(255, 248, 250, 0.85)), 
+                      url("../images/digital vault.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 header {
