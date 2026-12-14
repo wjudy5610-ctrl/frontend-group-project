@@ -3,6 +3,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
 body {
     
     background-image: linear-gradient(rgba(255, 248, 250, 0.85), rgba(255, 248, 250, 0.85)), 
